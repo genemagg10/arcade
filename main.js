@@ -62,6 +62,12 @@ const games = [
     url: "https://genemagg10.github.io/lafayette-game/",
     image: "./assets/lafayette-days.png",
   },
+  {
+    title: "Fashion Frenzy",
+    creator: "Ella",
+    url: "https://genemagg10.github.io/fashion-frenzy/",
+    image: "./assets/fashion-frenzy.png",
+  },
 ];
 
 // ---- Renderer ----
