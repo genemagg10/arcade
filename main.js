@@ -66,7 +66,7 @@ const games = [
     title: "Fashion Frenzy",
     creator: "Ella",
     url: "https://genemagg10.github.io/fashion-frenzy/",
-    image: "./assets/fashion-frenzy.png",
+    image: "./assets/fashion-frenzy-v2.jpg",
   },
 ];
 
