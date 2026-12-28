@@ -18,7 +18,7 @@ const games = [
     title: "Ingoizer's World",
     creator: "Luca",
     url: "https://genemagg10.github.io/adventure-game/",
-    image: "./assets/ingoizers-world-thumb.svg",
+    image: "./assets/ingoizers-world-v2.jpg",
   },
   {
     title: "Claw Machine Cuties",
@@ -48,7 +48,7 @@ const games = [
     title: "Pelada Legends",
     creator: "Gene",
     url: "https://genemagg10.github.io/pelada-legends/",
-    image: "./assets/pelada-legends-thumb.svg",
+    image: "./assets/pelada-legends-v2.jpg",
   },
   {
     title: "Downscale",
@@ -60,7 +60,7 @@ const games = [
     title: "Lafayette Days",
     creator: "Gene",
     url: "https://genemagg10.github.io/lafayette-game/",
-    image: "./assets/lafayette-days.png",
+    image: "./assets/lafayette-days-v2.jpg",
   },
   {
     title: "Fashion Frenzy",
